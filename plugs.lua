@@ -10,13 +10,13 @@ local plugins = {
 	'https://github.com/tylerbrazier/vim-y',
 	'https://github.com/tylerbrazier/vim-renegade',
 	'https://github.com/tylerbrazier/vim-flintstone',
+	'https://github.com/tylerbrazier/vim-compilers',
 	'https://github.com/tylerbrazier/vim-mdown',
 	'https://github.com/tylerbrazier/vim-gc',
 	'https://github.com/tylerbrazier/nvim-gh',
 	'https://github.com/tylerbrazier/nvim-gx',
 	'https://github.com/tylerbrazier/nvim-clmt',
 	'https://github.com/neovim/nvim-lspconfig',
-	'https://github.com/mfussenegger/nvim-lint',
 	'https://github.com/lewis6991/gitsigns.nvim',
 	'https://github.com/tpope/vim-surround',
 	'https://github.com/tpope/vim-repeat',
@@ -32,10 +32,6 @@ vim.api.nvim_create_autocmd('PackChanged', {
 			'Remember to npm i/up/rm -g:',
 			'typescript',
 			'typescript-language-server',
-			'markdownlint-cli2',
-			'',
-			'And pacman/brew:',
-			'shellcheck',
 		}, '\n'))
 	end
 })
@@ -45,15 +41,6 @@ vim.pack.add(plugins)
 vim.cmd('colorscheme flintstone')
 
 vim.lsp.enable('ts_ls')
-
-require('lint').linters_by_ft = {
-	markdown = { 'markdownlint-cli2' },
-	sh = { 'shellcheck' },
-}
-vim.api.nvim_create_autocmd('BufWritePost', {
-	group = augroup,
-	callback = function(ev) require('lint').try_lint() end
-})
 
 vim.keymap.set('n', 'gsp', ':Gitsigns preview_hunk<CR>')
 vim.keymap.set('n', 'gss', ':Gitsigns stage_hunk<CR>')
