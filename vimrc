@@ -19,10 +19,12 @@ nnoremap <Space>b :b <C-D>
 nnoremap <Space>d :ls<CR>:bd<Space>
 nnoremap <Space>f :find<Space>
 nnoremap <Space>g :grep<Space>
+nnoremap <Space>m :make <Up>
+nnoremap <Space>cm :compiler!<Space>
 nnoremap <Space>co :below copen<Bar>setl nowrap<CR>
 nnoremap <Space>cc :cclose<CR>
 nnoremap <Space>cd :lcd<Space>
-nnoremap <Space>m :mksession! <C-R>=v:this_session<CR>
+nnoremap <Space>S :mksession! <C-R>=v:this_session<CR>
 nnoremap <Space>x :new $HOME/.scratch.txt<CR>
 nnoremap <Space>z :set foldcolumn=auto<CR>zfi{
 
