@@ -22,8 +22,8 @@
 	sl = stash list --stat
 	sd = stash drop
 
-	up = push -u
 	down = pull --rebase --autostash
+	up = "!git push -u origin $(git branch --show-current)"
 
 	# deletes branch locally and on remote
 	out = "!f() { git branch -D $1; git push --delete origin $1; }; f"
