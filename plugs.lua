@@ -22,25 +22,11 @@ local plugins = {
 	'https://github.com/tpope/vim-repeat',
 }
 
-local augroup = vim.api.nvim_create_augroup('plugs', { clear = true })
-
--- :help vim.pack-events
-vim.api.nvim_create_autocmd('PackChanged', {
-	group = augroup,
-	callback = function(ev)
-		vim.fn.confirm(table.concat({
-			'Remember to npm i/up/rm -g:',
-			'typescript',
-			'typescript-language-server',
-		}, '\n'))
-	end
-})
-
 vim.pack.add(plugins)
 
 vim.cmd('colorscheme flintstone')
 
-vim.lsp.enable('ts_ls')
+vim.lsp.enable('ts_ls') -- npm i/up/rm -g typescript typescript-language-server
 
 vim.keymap.set('n', 'gsp', ':Gitsigns preview_hunk<CR>')
 vim.keymap.set('n', 'gss', ':Gitsigns stage_hunk<CR>')
