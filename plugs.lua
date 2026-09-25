@@ -27,6 +27,7 @@ vim.pack.add(plugins)
 vim.cmd('colorscheme flintstone')
 
 vim.lsp.enable('ts_ls') -- npm i/up/rm -g typescript typescript-language-server
+vim.lsp.enable('biome')
 
 vim.keymap.set('n', 'gsp', ':Gitsigns preview_hunk<CR>')
 vim.keymap.set('n', 'gss', ':Gitsigns stage_hunk<CR>')
