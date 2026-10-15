@@ -21,7 +21,7 @@ nnoremap <Space>f :find<Space>
 nnoremap <Space>g :grep<Space>
 nnoremap <Space>m :make <Up>
 nnoremap <Space>cm :compiler!<Space>
-nnoremap <Space>co :below copen<Bar>setl nowrap<CR>
+nnoremap <Space>co :below copen<Bar>setl nowrap cursorline<CR>
 nnoremap <Space>cc :cclose<CR>
 nnoremap <Space>cd :lcd<Space>
 nnoremap <Space>S :mksession! <C-R>=v:this_session<CR>
