@@ -19,6 +19,7 @@ nnoremap <Space>b :b <C-D>
 nnoremap <Space>d :ls<CR>:bd<Space>
 nnoremap <Space>f :find<Space>
 nnoremap <Space>g :grep<Space>
+vnoremap <Space>g "gy:grep <C-R>=shellescape(@g)<CR>
 nnoremap <Space>m :make <Up>
 nnoremap <Space>cm :compiler!<Space>
 nnoremap <Space>co :below copen<Bar>setl nowrap cursorline<CR>
