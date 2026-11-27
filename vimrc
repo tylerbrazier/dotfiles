@@ -1,4 +1,5 @@
 set notimeout
+set nomore
 set wildmode=full:lastused
 set cdpath=,$HOME/src
 
