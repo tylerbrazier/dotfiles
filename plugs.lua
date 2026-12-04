@@ -26,7 +26,23 @@ vim.lsp.enable({
 	-- :help lspconfig-all
 	"tsc", -- npm i (-g/-D) typescript
 	"biome", -- npm i (-g/-D) @biomejs/biome
-	"stylua", -- npm i -g @johnnymorganz/stylua-bin
+	"stylua", -- npm i -g @johnnymorganz/stylua-bin (or pacman/brew)
+	"lua_ls", -- pacman/brew
+})
+
+-- :help lsp-quickstart
+-- :help lspconfig-all
+vim.lsp.config("lua_ls", {
+	root_markers = { ".git" },
+	settings = {
+		Lua = {
+			runtime = { version = "LuaJIT" },
+			workspace = {
+				checkThirdParty = false,
+				library = { vim.env.VIMRUNTIME },
+			},
+		},
+	},
 })
 
 vim.cmd("colorscheme flintstone")
