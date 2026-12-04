@@ -16,7 +16,7 @@ local plugins = {
 	'https://github.com/tylerbrazier/nvim-gh',
 	'https://github.com/tylerbrazier/nvim-gx',
 	'https://github.com/tylerbrazier/nvim-clmt',
-	'https://github.com/neovim/nvim-lspconfig',
+	'https://github.com/neovim/nvim-lspconfig', -- :help lspconfig
 	'https://github.com/lewis6991/gitsigns.nvim',
 	'https://github.com/tpope/vim-surround',
 	'https://github.com/tpope/vim-repeat',
@@ -28,8 +28,8 @@ vim.cmd('colorscheme flintstone')
 
 vim.lsp.enable({
 	-- :help lspconfig-all
-	'ts_ls', -- npm i -g typescript typescript-language-server
-	'biome', -- (project local) npm i -D @biomejs/biome
+	'tsc',   -- npm i (-g/-D) typescript
+	'biome', -- npm i (-g/-D) @biomejs/biome
 })
 
 vim.keymap.set('n', 'gsp', ':Gitsigns preview_hunk<CR>')
