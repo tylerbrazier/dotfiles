@@ -30,6 +30,8 @@ vim.lsp.enable({
 
 vim.cmd('colorscheme flintstone')
 
+vim.keymap.set('n', 'g<Up>', ':lua vim.pack.update()<CR>')
+
 -- fmt mapping similar to other lsp actions (:help lsp-defaults)
 vim.keymap.set('n', 'grf', ':lua vim.lsp.buf.format()<CR>')
 
