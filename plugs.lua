@@ -35,6 +35,14 @@ vim.keymap.set('n', 'g<Up>', ':lua vim.pack.update()<CR>')
 -- mappings similar to other lsp actions (:help lsp-defaults)
 vim.keymap.set('n', 'grf', ':lua vim.lsp.buf.format()<CR>')
 vim.keymap.set('n', 'grh', ':checkhealth vim.lsp<CR>')
+vim.keymap.set('n', 'grc', function()
+	print('Attached LSP clients: ' .. table.concat(
+		vim.tbl_map(function(c)
+			return c.name
+		end, vim.lsp.get_clients({ bufnr = 0 })),
+		', '
+	))
+end)
 
 vim.keymap.set('n', 'gsp', ':Gitsigns preview_hunk<CR>')
 vim.keymap.set('n', 'gss', ':Gitsigns stage_hunk<CR>')
