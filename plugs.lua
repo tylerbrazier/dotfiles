@@ -3,7 +3,7 @@
 -- To work on these, manually clone into ~/.config/nvim/pack/whatever/start
 -- and nvim should load them first as long as 'packpath' has
 -- ~/.config/nvim before ~/.local/share/nvim/site (:set packpath?)
-local plugins = {
+vim.pack.add({
 	'https://github.com/tylerbrazier/vim-forgit',
 	'https://github.com/tylerbrazier/vim-marcos',
 	'https://github.com/tylerbrazier/vim-rwx',
@@ -20,17 +20,15 @@ local plugins = {
 	'https://github.com/lewis6991/gitsigns.nvim',
 	'https://github.com/tpope/vim-surround',
 	'https://github.com/tpope/vim-repeat',
-}
-
-vim.pack.add(plugins)
-
-vim.cmd('colorscheme flintstone')
+})
 
 vim.lsp.enable({
 	-- :help lspconfig-all
 	'tsc',   -- npm i (-g/-D) typescript
 	'biome', -- npm i (-g/-D) @biomejs/biome
 })
+
+vim.cmd('colorscheme flintstone')
 
 -- fmt mapping similar to other lsp actions (:help lsp-defaults)
 vim.keymap.set('n', 'grf', ':lua vim.lsp.buf.format()<CR>')
