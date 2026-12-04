@@ -32,6 +32,9 @@ vim.lsp.enable({
 	'biome', -- npm i (-g/-D) @biomejs/biome
 })
 
+-- fmt mapping similar to other lsp actions (:help lsp-defaults)
+vim.keymap.set('n', 'grf', ':lua vim.lsp.buf.format()<CR>')
+
 vim.keymap.set('n', 'gsp', ':Gitsigns preview_hunk<CR>')
 vim.keymap.set('n', 'gss', ':Gitsigns stage_hunk<CR>')
 vim.keymap.set('n', 'gsr', ':Gitsigns reset_hunk<CR>')
