@@ -24,8 +24,9 @@ vim.pack.add({
 
 vim.lsp.enable({
 	-- :help lspconfig-all
-	'tsc',   -- npm i (-g/-D) typescript
-	'biome', -- npm i (-g/-D) @biomejs/biome
+	'tsc',    -- npm i (-g/-D) typescript
+	'biome',  -- npm i (-g/-D) @biomejs/biome
+	'stylua', -- npm i -g @johnnymorganz/stylua-bin
 })
 
 vim.cmd('colorscheme flintstone')
