@@ -27,7 +27,7 @@ nmap <Space>co :below copen<Bar>setl nowrap cursorline<CR>
 nmap <Space>cc :cclose<CR>
 nmap <Space>cd :lcd<Space>
 nmap <Space>S :mksession! <C-R>=v:this_session<CR>
-nmap <Space>x :new $HOME/.scratch.txt<CR>
+nmap <Space>x :e $HOME/.scratch.txt<CR>
 nmap <Space>z :set foldcolumn=auto<CR>zfi{
 
 nmap <Space><CR> :below term<CR>
