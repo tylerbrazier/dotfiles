@@ -30,8 +30,7 @@ nmap <Space>S :mksession! <C-R>=v:this_session<CR>
 nmap <Space>x :e $HOME/.scratch.txt<CR>
 nmap <Space>z :set foldcolumn=auto<CR>zfi{
 
-nmap <Space><CR> :below term<CR>
-nmap <Space><BS> :below term <Up>
+nmap <Space><CR> :term <Up>
 tmap <C-X> <C-\><C-N>
 
 nmap <Space>iw :setl invwrap wrap?<CR>

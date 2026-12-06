@@ -16,6 +16,7 @@ vim.pack.add({
 	"https://github.com/tylerbrazier/nvim-gh",
 	"https://github.com/tylerbrazier/nvim-gx",
 	"https://github.com/tylerbrazier/nvim-clmt",
+	"https://github.com/tylerbrazier/nvim-rewind",
 	"https://github.com/neovim/nvim-lspconfig", -- :help lspconfig
 	"https://github.com/lewis6991/gitsigns.nvim",
 	"https://github.com/tpope/vim-surround",
