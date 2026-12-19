@@ -6,7 +6,7 @@
 vim.pack.add({
 	"https://github.com/tylerbrazier/vim-forgit",
 	"https://github.com/tylerbrazier/vim-marcos",
-	"https://github.com/tylerbrazier/vim-rwx",
+	-- "https://github.com/tylerbrazier/vim-rwx", TODO add maps to dir.lua
 	"https://github.com/tylerbrazier/vim-y",
 	"https://github.com/tylerbrazier/vim-renegade",
 	"https://github.com/tylerbrazier/vim-flintstone",
