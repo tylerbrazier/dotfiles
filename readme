@@ -1,5 +1,9 @@
 git clone git@github.com:tylerbrazier/dotfiles ~/src/dotfiles
 
+Sourcing these from home gives you the best of cp and ln,
+and neither of the drawbacks:
+you can still make local modifications and stay in sync on git pull.
+
 ~/.bashrc
 	. ~/src/dotfiles/bashrc
 
