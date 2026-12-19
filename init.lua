@@ -1,3 +1,75 @@
+vim.cmd([[
+set notimeout
+set nomore
+set wildmode=full:lastused
+set cdpath=,$HOME/src
+
+" :help package-nohlsearch
+packadd nohlsearch
+
+nmap j gj
+nmap k gk
+cmap <C-P> <Up>
+cmap <C-N> <Down>
+
+nmap <Space>w :w<CR>
+nmap <Space>q :q<CR>
+nmap <Space>e :e <C-D>
+nmap <Space>r :e %:h/<C-D>
+nmap <Space>a :e #<CR>
+nmap <Space>b :b <C-D>
+nmap <Space>d :bd <C-D>
+nmap <Space>f :find<Space>
+nmap <Space>g :grep<Space>
+vmap <Space>g "gy:grep <C-R>=shellescape(@g)<CR>
+nmap <Space>m :make <Up>
+nmap <Space>n :cnext<CR>zz
+nmap <Space>p :cprevious<CR>zz
+nmap <Space>cm :compiler!<Space>
+nmap <Space>co :below copen<Bar>setl nowrap cursorline<CR>
+nmap <Space>cc :cclose<CR>
+nmap <Space>cd :lcd<Space>
+nmap <Space>S :mksession! <C-R>=v:this_session<CR>
+nmap <Space>x :e $HOME/.scratch.txt<CR>
+nmap <Space>z :set foldcolumn=auto<CR>zfi{
+
+nmap <Space><CR> :term <Up>
+tmap <C-X> <C-\><C-N>
+
+nmap <Space>iw :setl invwrap wrap?<CR>
+nmap <Space>im :setl invmore more?<CR>
+nmap <Space>is :setl invspell spell?<CR>
+nmap <Space>in :setl invnumber number?<CR>
+nmap <Space>il :setl invlinebreak linebreak?<CR>
+nmap <Space>ii :setl invignorecase ignorecase?<CR>
+nmap <Space>ic :let &l:cc = (&cc > 0) ? 0 : <Up>
+
+nmap <Space>s <C-W>s
+nmap <Space>v <C-W>v
+nmap <Space>h <C-W>h
+nmap <Space>j <C-W>j
+nmap <Space>k <C-W>k
+nmap <Space>l <C-W>l
+nmap <Space>H <C-W>H
+nmap <Space>J <C-W>J
+nmap <Space>K <C-W>K
+nmap <Space>L <C-W>L
+
+nmap <Space>t :tab split<CR>
+nmap <Space>1 1gt
+nmap <Space>2 2gt
+nmap <Space>3 3gt
+nmap <Space>4 4gt
+nmap <Space>5 5gt
+nmap <Space>6 6gt
+nmap <Space>7 7gt
+nmap <Space>8 8gt
+nmap <Space>9 9gt
+nmap <Space>0 :tablast<CR>
+nmap <Space>- :tabmove -<CR>
+nmap <Space>+ :tabmove +<CR>
+]])
+
 -- :help vim.pack
 -- These are cloned into ~/.local/share/nvim/site/pack/core/opt
 -- To work on these, manually clone into ~/.config/nvim/pack/whatever/start

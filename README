@@ -3,16 +3,8 @@ git clone git@github.com:tylerbrazier/dotfiles ~/src/dotfiles
 ~/.bashrc
 	. ~/src/dotfiles/bashrc
 
-~/.vimrc
-	source $VIMRUNTIME/defaults.vim
-	source ~/src/dotfiles/vimrc
-
-	set clipboard=unnamed,unnamedplus
-
 ~/.config/nvim/init.lua
-	vim.cmd('source ~/src/dotfiles/vimrc')
-	vim.cmd('source ~/src/dotfiles/plugs.lua')
-
+	vim.cmd('source ~/src/dotfiles/init.lua')
 	vim.o.clipboard = 'unnamed,unnamedplus'
 
 ~/.gitconfig
