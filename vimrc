@@ -22,6 +22,8 @@ nmap <Space>f :find<Space>
 nmap <Space>g :grep<Space>
 vmap <Space>g "gy:grep <C-R>=shellescape(@g)<CR>
 nmap <Space>m :make <Up>
+nmap <Space>n :cnext<CR>zz
+nmap <Space>p :cprevious<CR>zz
 nmap <Space>cm :compiler!<Space>
 nmap <Space>co :below copen<Bar>setl nowrap cursorline<CR>
 nmap <Space>cc :cclose<CR>
