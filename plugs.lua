@@ -46,7 +46,7 @@ vim.lsp.config("lua_ls", {
 	},
 })
 
-vim.cmd("colorscheme flintstone")
+vim.cmd("colorscheme flagstone")
 
 vim.keymap.set("n", "g<Up>", ":lua vim.pack.update()<CR>")
 
