@@ -35,3 +35,8 @@ _prompt_command() {
 	PS1+='\$ '
 }
 PROMPT_COMMAND=_prompt_command
+
+[ -f ~/.git-completion.bash ] || curl -o ~/.git-completion.bash \
+	https://raw.githubusercontent.com/git/git/refs/heads/master/contrib/completion/git-completion.bash
+. ~/.git-completion.bash
+
