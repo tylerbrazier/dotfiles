@@ -6,7 +6,7 @@ alias rm='rm -r'
 alias df='df -h'
 alias du='du -h -s'
 alias grep='grep --color=auto -I'
-cd() { builtin cd "$@" 2>/dev/null || command cd "$@" && ls; }
+cd() { builtin cd "$@" && ls; }
 
 bind 'set completion-ignore-case on'
 
