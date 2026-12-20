@@ -16,11 +16,14 @@ bind '"\C-n": history-search-forward'
 
 export EDITOR=nvim
 export MANPAGER='nvim +Man!' # :help :Man
-export HISTCONTROL=ignoredups
+
 case ":$PATH:" in
 	*":$HOME/bin:"*);;
 	*) export PATH="$HOME/bin:$PATH";;
 esac
+
+HISTCONTROL=ignoredups
+shopt -s histappend
 
 _prompt_command() {
 	PS1='\w '
