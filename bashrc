@@ -17,10 +17,7 @@ bind '"\C-n": history-search-forward'
 export EDITOR=nvim
 export MANPAGER='nvim +Man!' # :help :Man
 
-case ":$PATH:" in
-	*":$HOME/bin:"*);;
-	*) export PATH="$HOME/bin:$PATH";;
-esac
+[[ :$PATH: == *":$HOME/bin:"* ]] || PATH="$HOME/bin:$PATH"
 
 HISTCONTROL=ignoredups
 shopt -s histappend
