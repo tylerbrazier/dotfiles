@@ -22,4 +22,16 @@ case ":$PATH:" in
 	*) export PATH="$HOME/bin:$PATH";;
 esac
 
-PS1='\w\[\e[32m\]$(git branch 2>&1 | sed -n "s/^\* \(.*\)/ \1/p")\[\e[0m\] \$ '
+_prompt_command() {
+	PS1='\w '
+
+	local b="$(git branch --show-current 2>/dev/null)"
+	[ -n "$b" ] && PS1+="\[\e[32m\]$b\[\e[0m\] "
+
+	local j="$(jobs -p)"
+	set -- $j
+	[ $# -gt 0 ] && PS1+="$# "
+
+	PS1+='\$ '
+}
+PROMPT_COMMAND=_prompt_command
