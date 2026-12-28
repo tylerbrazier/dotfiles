@@ -78,7 +78,6 @@ nmap <Space>+ :tabmove +<CR>
 vim.pack.add({
 	"https://github.com/tylerbrazier/vim-forgit",
 	"https://github.com/tylerbrazier/vim-marcos",
-	"https://github.com/tylerbrazier/vim-y",
 	"https://github.com/tylerbrazier/vim-renegade",
 	"https://github.com/tylerbrazier/vim-flintstone",
 	"https://github.com/tylerbrazier/vim-compilers",
@@ -86,6 +85,7 @@ vim.pack.add({
 	"https://github.com/tylerbrazier/nvim-gc",
 	"https://github.com/tylerbrazier/nvim-gh",
 	"https://github.com/tylerbrazier/nvim-gx",
+	"https://github.com/tylerbrazier/nvim-gy",
 	"https://github.com/tylerbrazier/nvim-rwx",
 	"https://github.com/tylerbrazier/nvim-clmt",
 	"https://github.com/tylerbrazier/nvim-rewind",
