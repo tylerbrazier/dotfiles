@@ -78,7 +78,6 @@ nmap <Space>+ :tabmove +<CR>
 vim.pack.add({
 	"https://github.com/tylerbrazier/vim-forgit",
 	"https://github.com/tylerbrazier/vim-marcos",
-	-- "https://github.com/tylerbrazier/vim-rwx", TODO add maps to dir.lua
 	"https://github.com/tylerbrazier/vim-y",
 	"https://github.com/tylerbrazier/vim-renegade",
 	"https://github.com/tylerbrazier/vim-flintstone",
@@ -87,6 +86,7 @@ vim.pack.add({
 	"https://github.com/tylerbrazier/vim-gc",
 	"https://github.com/tylerbrazier/nvim-gh",
 	"https://github.com/tylerbrazier/nvim-gx",
+	"https://github.com/tylerbrazier/nvim-rwx",
 	"https://github.com/tylerbrazier/nvim-clmt",
 	"https://github.com/tylerbrazier/nvim-rewind",
 	"https://github.com/neovim/nvim-lspconfig", -- :help lspconfig
