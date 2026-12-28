@@ -83,7 +83,7 @@ vim.pack.add({
 	"https://github.com/tylerbrazier/vim-flintstone",
 	"https://github.com/tylerbrazier/vim-compilers",
 	"https://github.com/tylerbrazier/vim-mdown",
-	"https://github.com/tylerbrazier/vim-gc",
+	"https://github.com/tylerbrazier/nvim-gc",
 	"https://github.com/tylerbrazier/nvim-gh",
 	"https://github.com/tylerbrazier/nvim-gx",
 	"https://github.com/tylerbrazier/nvim-rwx",
